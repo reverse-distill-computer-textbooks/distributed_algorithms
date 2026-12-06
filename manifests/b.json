@@ -1,0 +1,38 @@
+[
+  {
+    "title": "9. Asynchronous Shared Memory Model",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. Mutual Exclusion",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. Resource Allocation",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. Consensus",
+    "file": "chapters/ch-12.md"
+  },
+  {
+    "title": "13. Atomic Objects",
+    "file": "chapters/ch-13.md"
+  },
+  {
+    "title": "14. Asynchronous Network Model",
+    "file": "chapters/ch-14.md"
+  },
+  {
+    "title": "15. Basic Asynchronous Network Algorithms",
+    "file": "chapters/ch-15.md"
+  },
+  {
+    "title": "16. Synchronizers",
+    "file": "chapters/ch-16.md"
+  },
+  {
+    "title": "17. Shared Memory versus Networks",
+    "file": "chapters/ch-17.md"
+  }
+]

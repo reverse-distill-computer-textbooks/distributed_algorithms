@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 220" width="630" height="220" role="img" aria-labelledby="title desc">
+<title id="title">Consistent cut with one message in flight</title>
+<desc id="desc">The send is included in the process P prefix. Its receive is not yet in the process Q prefix, so the channel contains that message at the cut.</desc>
+<defs><marker id="tip" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#1c5b80"/></marker></defs>
+<rect width="630" height="220" fill="#f4f9fd"/>
+<rect x="45" y="47" width="268" height="127" fill="#deeffe"/>
+<path d="M64 79 H578 M64 145 H578" stroke="#284968" stroke-width="2"/>
+<path d="M313 42 V178" stroke="#714724" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M203 79 L423 145" stroke="#1c5b80" stroke-width="2" marker-end="url(#tip)"/>
+<circle cx="203" cy="79" r="6" fill="#1c5b80"/><circle cx="424" cy="145" r="6" fill="#1c5b80"/>
+<g fill="#172f45" font-family="system-ui,sans-serif" font-size="16">
+<text x="58" y="31">Included prefix</text><text x="328" y="31">Excluded suffix</text>
+<text x="24" y="84">P</text><text x="24" y="150">Q</text>
+<text x="181" y="67">Send</text><text x="399" y="166">Receive</text>
+<text x="60" y="202">The message belongs to the channel state, not the receiver state.</text></g>
+</svg>

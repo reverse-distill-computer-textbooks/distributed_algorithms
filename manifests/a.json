@@ -1,0 +1,42 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/ch-01.md",
+    "part": "Overview"
+  },
+  {
+    "title": "2. Modelling I: Synchronous Network Model",
+    "file": "chapters/ch-02.md",
+    "part": "Part I: Synchronous Network Algorithms"
+  },
+  {
+    "title": "3. Leader Election in a Synchronous Ring",
+    "file": "chapters/ch-03.md",
+    "part": "Part I: Synchronous Network Algorithms"
+  },
+  {
+    "title": "4. Algorithms in General Synchronous Networks",
+    "file": "chapters/ch-04.md",
+    "part": "Part I: Synchronous Network Algorithms"
+  },
+  {
+    "title": "5. Distributed Consensus with Link Failures",
+    "file": "chapters/ch-05.md",
+    "part": "Part I: Synchronous Network Algorithms"
+  },
+  {
+    "title": "6. Distributed Consensus with Process Failures",
+    "file": "chapters/ch-06.md",
+    "part": "Part I: Synchronous Network Algorithms"
+  },
+  {
+    "title": "7. More Consensus Problems",
+    "file": "chapters/ch-07.md",
+    "part": "Part I: Synchronous Network Algorithms"
+  },
+  {
+    "title": "8. Modelling II: Asynchronous System Model",
+    "file": "chapters/ch-08.md",
+    "part": "Part II: Asynchronous Algorithms"
+  }
+]

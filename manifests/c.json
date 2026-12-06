@@ -1,0 +1,34 @@
+[
+  {
+    "title": "18. Logical Time",
+    "file": "chapters/ch-18.md"
+  },
+  {
+    "title": "19. Consistent Global Snapshots and Stable Property Detection",
+    "file": "chapters/ch-19.md"
+  },
+  {
+    "title": "20. Network Resource Allocation",
+    "file": "chapters/ch-20.md"
+  },
+  {
+    "title": "21. Asynchronous Network Computing with Process Failures",
+    "file": "chapters/ch-21.md"
+  },
+  {
+    "title": "22. Data Link Protocols",
+    "file": "chapters/ch-22.md"
+  },
+  {
+    "title": "23. Partially Synchronous System Models",
+    "file": "chapters/ch-23.md"
+  },
+  {
+    "title": "24. Mutual Exclusion with Partial Synchrony",
+    "file": "chapters/ch-24.md"
+  },
+  {
+    "title": "25. Consensus with Partial Synchrony",
+    "file": "chapters/ch-25.md"
+  }
+]

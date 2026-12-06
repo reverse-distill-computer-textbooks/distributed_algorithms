@@ -1,0 +1,127 @@
+[
+  {
+    "title": "1. Introduction",
+    "file": "chapters/ch-01.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "2. Modelling I: Synchronous Network Model",
+    "file": "chapters/ch-02.md",
+    "part": "I · Synchronous networks"
+  },
+  {
+    "title": "3. Leader Election in a Synchronous Ring",
+    "file": "chapters/ch-03.md",
+    "part": "I · Synchronous networks"
+  },
+  {
+    "title": "4. Algorithms in General Synchronous Networks",
+    "file": "chapters/ch-04.md",
+    "part": "I · Synchronous networks"
+  },
+  {
+    "title": "5. Distributed Consensus with Link Failures",
+    "file": "chapters/ch-05.md",
+    "part": "I · Synchronous networks"
+  },
+  {
+    "title": "6. Distributed Consensus with Process Failures",
+    "file": "chapters/ch-06.md",
+    "part": "I · Synchronous networks"
+  },
+  {
+    "title": "7. More Consensus Problems",
+    "file": "chapters/ch-07.md",
+    "part": "I · Synchronous networks"
+  },
+  {
+    "title": "8. Modelling II: Asynchronous System Model",
+    "file": "chapters/ch-08.md",
+    "part": "II · Asynchronous model"
+  },
+  {
+    "title": "9. Asynchronous Shared Memory Model",
+    "file": "chapters/ch-09.md",
+    "part": "IIA · Asynchronous shared memory"
+  },
+  {
+    "title": "10. Mutual Exclusion",
+    "file": "chapters/ch-10.md",
+    "part": "IIA · Asynchronous shared memory"
+  },
+  {
+    "title": "11. Resource Allocation",
+    "file": "chapters/ch-11.md",
+    "part": "IIA · Asynchronous shared memory"
+  },
+  {
+    "title": "12. Consensus",
+    "file": "chapters/ch-12.md",
+    "part": "IIA · Asynchronous shared memory"
+  },
+  {
+    "title": "13. Atomic Objects",
+    "file": "chapters/ch-13.md",
+    "part": "IIA · Asynchronous shared memory"
+  },
+  {
+    "title": "14. Asynchronous Network Model",
+    "file": "chapters/ch-14.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "15. Basic Asynchronous Network Algorithms",
+    "file": "chapters/ch-15.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "16. Synchronizers",
+    "file": "chapters/ch-16.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "17. Shared Memory versus Networks",
+    "file": "chapters/ch-17.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "18. Logical Time",
+    "file": "chapters/ch-18.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "19. Consistent Global Snapshots and Stable Property Detection",
+    "file": "chapters/ch-19.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "20. Network Resource Allocation",
+    "file": "chapters/ch-20.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "21. Asynchronous Network Computing with Process Failures",
+    "file": "chapters/ch-21.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "22. Data Link Protocols",
+    "file": "chapters/ch-22.md",
+    "part": "IIB · Asynchronous networks"
+  },
+  {
+    "title": "23. Partially Synchronous System Models",
+    "file": "chapters/ch-23.md",
+    "part": "III · Partial synchrony"
+  },
+  {
+    "title": "24. Mutual Exclusion with Partial Synchrony",
+    "file": "chapters/ch-24.md",
+    "part": "III · Partial synchrony"
+  },
+  {
+    "title": "25. Consensus with Partial Synchrony",
+    "file": "chapters/ch-25.md",
+    "part": "III · Partial synchrony"
+  }
+]
